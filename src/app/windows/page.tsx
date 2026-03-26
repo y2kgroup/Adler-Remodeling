@@ -49,7 +49,7 @@ export default function Windows() {
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             {/* Feature Card 1 */}
-            <div className="group p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left">
+            <div className="group p-6 lg:p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left">
               <div className="w-20 h-20 bg-[#fcb900]/10 rounded-full flex items-center justify-center mb-8 group-hover:bg-[#fcb900]/20 transition-colors">
                 <span className="material-symbols-outlined text-[#fcb900] text-4xl" aria-hidden="true">home</span>
               </div>
@@ -57,7 +57,7 @@ export default function Windows() {
               <p className="text-secondary leading-relaxed text-lg">Upgrading your home's windows is one of the most impactful investments you can make for your property's value, comfort, and curb appeal. Our premium replacement windows not only breathe new life into your exterior but also dramatically reduce your monthly energy bills by keeping your home perfectly insulated year round. Whether you want to modernize your aesthetic or restore historical charm, we provide tailor made solutions to fit your exact vision. Stop letting drafts hold your home back. Contact our expert team today to schedule your free, no obligation consultation and get started!</p>
             </div>
             {/* Feature Card 2 */}
-            <div className="group p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left">
+            <div className="group p-6 lg:p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left">
               <div className="w-20 h-20 bg-[#fcb900]/10 rounded-full flex items-center justify-center mb-8 group-hover:bg-[#fcb900]/20 transition-colors">
                 <span className="material-symbols-outlined text-[#fcb900] text-4xl" aria-hidden="true">light_mode</span>
               </div>
@@ -65,7 +65,7 @@ export default function Windows() {
               <p className="text-secondary leading-relaxed text-lg">Imagine your kitchen, living room, and hallways bathed in gorgeous, natural sunlight. The right window design completely changes how a space feels, making dark areas feel expansive, welcoming, and vibrant. We specialize in custom window installations designed to maximize your view and optimize the light flowing into your most cherished living spaces. From sleek picture windows to elegant sliders, our high quality products are built to perform and designed to inspire. Ready to brighten up your everyday life? Reach out to our dedicated team today and let us bring your vision into reality!</p>
             </div>
             {/* Feature Card 3 */}
-            <div className="group p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left">
+            <div className="group p-6 lg:p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left">
               <div className="w-20 h-20 bg-[#fcb900]/10 rounded-full flex items-center justify-center mb-8 group-hover:bg-[#fcb900]/20 transition-colors">
                 <span className="material-symbols-outlined text-[#fcb900] text-4xl" aria-hidden="true">shield_lock</span>
               </div>
@@ -92,7 +92,7 @@ export default function Windows() {
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ-wl0AmW1q22egeO_QeN2LAO6_vGVyE6-Imm2WE9mR0Sl8XH5yEn1HbiRxB5tJyIBGT8oqKFUbspMw3S3_S7IV-J65RK4lA5SQZl1RFcwbcsZM6Rr7ve26SivesYsWArCZAcNQ0EbvV3lmId5B0TQv0nSXUWh7R2cIwt1kcV_1wJnYmC50fas6HwhdCPaHIMdmZY15aDu6IFaGIGI21hRTbEdiaREgNpPisGgarF8DNr_TlIdZtA3xOnj97pSsrdxvlFqTjzsrDA"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
-              <div className="absolute bottom-0 left-0 p-10 drop-shadow-md">
+              <div className="absolute bottom-0 left-0 p-6 md:p-10 drop-shadow-md">
                 <h3 className="text-4xl font-headline font-bold text-white mb-2 drop-shadow-lg">Double-hung</h3>
                 <p className="text-white/90 max-w-md text-lg drop-shadow-lg">The timeless standard of American architecture. Featuring two vertically movable sashes for maximum ventilation control and tilt-in designs for easy cleaning from the inside. Ideal for traditional and craftsman aesthetics.</p>
               </div>
@@ -131,7 +131,7 @@ export default function Windows() {
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIn7_n5-RKXN0p1Hjrwv_QnELeMy6TCAmo3jYwF19c_bLioVhnzLGXnSe70G2ilqgJ-ptmsV00ZU2Rd90UOPsGnpDzRp_2GSe2WiBEKMi9eNLRHyeSYN7J0NGdH8MzbVWAXP9fLpaq3Wg1ckPSRS-7y0IeEuFpT7jBblX0c-IwARRGrxQiPGvGHwIZ_CqneIu2skr6luwOlwSQ218t373zVmVxf8-eJpzDG32WT62hM-RennW0pAImOUNCkyS_N3PCRS-cp8jg1hQ"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-transparent opacity-90 group-hover:opacity-100 transition-opacity"></div>
-              <div className="absolute bottom-0 left-0 p-10 drop-shadow-md">
+              <div className="absolute bottom-0 left-0 p-6 md:p-10 drop-shadow-md">
                 <h3 className="text-4xl font-headline font-bold text-white mb-2 drop-shadow-lg">Specialty Shapes</h3>
                 <p className="text-white/90 max-w-md text-lg drop-shadow-lg">Custom geometric and architectural designs—from half-circles and transoms to dramatic floor-to-ceiling trapezoids—that add unique character and dramatic focal points to your home's exterior facade and interior spaces.</p>
               </div>
@@ -144,7 +144,7 @@ export default function Windows() {
       <WindowTypesCarousel />
 
       {/* CTA Section */}
-      <section className="py-24 relative overflow-hidden">
+      <section className="py-16 lg:py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-primary"></div>
         <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-[800px] h-[800px] bg-white/10 rounded-full blur-3xl"></div>
         <div className="relative z-10 max-w-7xl mx-auto px-8 flex flex-col md:flex-row items-center justify-between gap-12">
@@ -152,7 +152,7 @@ export default function Windows() {
             <h2 className="text-5xl md:text-6xl font-headline font-extrabold tracking-tighter mb-6">Ready to see the <br />difference?</h2>
             <p className="text-xl text-white/80 leading-relaxed">Schedule a complimentary in-home consultation. Our specialists will help you select the perfect energy-efficient solution for your space.</p>
           </div>
-          <ContactForm title="Schedule Your Consultation" className="bg-white p-10 rounded-2xl shadow-xl w-full max-w-lg border border-outline-variant/20 text-on-surface" />
+          <ContactForm title="Schedule Your Consultation" className="bg-white p-6 md:p-10 rounded-2xl shadow-xl w-full max-w-lg border border-outline-variant/20 text-on-surface" />
         </div>
       </section>
     </>

@@ -2,7 +2,7 @@ export default function About() {
   return (
     <>
       {/* Hero Section: Editorial Style */}
-      <section className="relative px-8 py-24 md:py-32 max-w-7xl mx-auto overflow-hidden">
+      <section className="relative px-8 py-16 lg:py-24 md:py-32 max-w-7xl mx-auto overflow-hidden">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 z-10">
             <span className="inline-block px-4 py-1 mb-6 text-xs font-bold tracking-[0.2em] uppercase text-primary border-l-2 border-primary">Legacy of Craftsmanship</span>
@@ -35,8 +35,8 @@ export default function About() {
       </section>
 
       {/* Our Story / Commitment Section */}
-      <section className="bg-surface-container-low py-24 px-8">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
+      <section className="bg-surface-container-low py-16 lg:py-24 px-8">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
           <div>
             <h2 className="text-4xl font-headline font-bold tracking-tight mb-8">The Adler Commitment</h2>
             <p className="text-lg text-secondary mb-6 leading-relaxed">
@@ -72,7 +72,7 @@ export default function About() {
       </section>
 
       {/* The Adler Way: Process Bento Grid */}
-      <section className="py-24 px-8 max-w-7xl mx-auto">
+      <section className="py-16 lg:py-24 px-8 max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <span className="text-primary font-bold tracking-[0.3em] uppercase text-xs">Our Process</span>
           <h2 className="text-5xl font-headline font-bold mt-4">The Adler Way</h2>
@@ -80,7 +80,7 @@ export default function About() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           
           {/* Step 1: 2-col wide */}
-          <div className="md:col-span-2 bg-white p-10 rounded-2xl border border-outline-variant/30 flex flex-col justify-between group hover:border-primary/50 hover:shadow-md transition-all">
+          <div className="md:col-span-2 bg-white p-6 md:p-10 rounded-2xl border border-outline-variant/30 flex flex-col justify-between group hover:border-primary/50 hover:shadow-md transition-all">
             <div>
               <span className="material-symbols-outlined text-primary text-5xl mb-6" aria-hidden="true">home_health</span>
               <h3 className="text-3xl font-headline font-bold mb-4">Phase 01: In-Home Consultation</h3>
@@ -93,21 +93,21 @@ export default function About() {
           </div>
 
           {/* Step 2: 1-col */}
-          <div className="bg-surface-container-highest p-10 rounded-2xl flex flex-col justify-center group hover:shadow-md transition-all border border-transparent hover:border-outline-variant/30">
+          <div className="bg-surface-container-highest p-6 md:p-10 rounded-2xl flex flex-col justify-center group hover:shadow-md transition-all border border-transparent hover:border-outline-variant/30">
             <span className="material-symbols-outlined text-primary text-5xl mb-6 flex-shrink-0" aria-hidden="true">square_foot</span>
             <h3 className="text-2xl font-headline font-bold mb-4">Phase 02: Precise Measurements</h3>
             <p className="text-secondary text-sm leading-relaxed">Our technicians use laser-precision equipment to ensure your new units fit perfectly, eliminating potential air leaks or structural issues.</p>
           </div>
 
           {/* Step 3: 1-col */}
-          <div className="bg-primary-container p-10 rounded-2xl flex flex-col justify-center text-on-primary-container group hover:shadow-md transition-all">
+          <div className="bg-primary-container p-6 md:p-10 rounded-2xl flex flex-col justify-center text-on-primary-container group hover:shadow-md transition-all">
             <span className="material-symbols-outlined text-5xl mb-6 flex-shrink-0" aria-hidden="true">construction</span>
             <h3 className="text-2xl font-headline font-bold mb-4">Phase 03: Expert Installation</h3>
             <p className="text-on-primary-container/80 text-sm leading-relaxed">Our certified crews handle the heavy lifting with surgical precision, maintaining a clean workspace and respecting your home environment.</p>
           </div>
 
           {/* Step 4: 2-col wide */}
-          <div className="md:col-span-2 bg-on-surface p-10 rounded-2xl flex flex-col justify-between text-white group hover:shadow-xl transition-all">
+          <div className="md:col-span-2 bg-on-surface p-6 md:p-10 rounded-2xl flex flex-col justify-between text-white group hover:shadow-xl transition-all">
             <div>
               <span className="material-symbols-outlined text-[#fcb900] text-5xl mb-6" aria-hidden="true">verified_user</span>
               <h3 className="text-3xl font-headline font-bold mb-4">Phase 04: Customer Care</h3>
@@ -126,7 +126,7 @@ export default function About() {
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMzO-vI2ELnugN7gmKpeqd7eDXVP7zy3bElzl8563DJDJXDGcY-4CDKqk1SXqPbHTPbOzfY6bqgoaEQsxeIcnSGoo5AtnCzbMMP4WW5pqMW0RHmC5h_Ms5k9gB8ZjTDj1mPV4PJRcShhB1MmGkqiEHZupHia5iZMVAzr1Hlev3o-pUa9APEAXQyOZY47iBuULyRrDDdU5h_-Eb_hiBp2c-IeVefsJ-Cge304eswIoygDnaJ9kVbBK8d6iHUmSazCbxMYrCXX1f-Fw"
               alt="Extreme close up of a high quality finished wood joint"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-center justify-center p-10">
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-center justify-center p-6 md:p-10">
               <p className="text-white font-headline text-3xl md:text-5xl font-bold italic text-center max-w-4xl drop-shadow-lg">"Quality is never an accident; it is always the result of intelligent effort."</p>
             </div>
           </div>
@@ -136,7 +136,7 @@ export default function About() {
 
 
       {/* Community & Trust Badges */}
-      <section className="py-24 px-8 relative overflow-hidden text-white">
+      <section className="py-16 lg:py-24 px-8 relative overflow-hidden text-white">
         <div className="absolute inset-0 bg-primary"></div>
         <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-[800px] h-[800px] bg-white/10 rounded-full blur-3xl"></div>
         <div className="relative z-10 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -177,7 +177,7 @@ export default function About() {
               </div>
             </div>
           </div>
-          <div className="bg-white text-on-surface rounded-[2rem] p-10 shadow-2xl relative overflow-hidden border border-outline-variant/10">
+          <div className="bg-white text-on-surface rounded-[2rem] p-6 md:p-10 shadow-2xl relative overflow-hidden border border-outline-variant/10">
             {/* Subtle background glow for the card */}
             <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4"></div>
             

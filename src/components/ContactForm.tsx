@@ -10,7 +10,7 @@ interface ContactFormProps {
 
 export default function ContactForm({ 
   title,
-  className = "bg-white p-10 rounded-2xl text-on-surface shadow-2xl w-full max-w-lg",
+  className = "bg-white p-6 md:p-10 rounded-2xl text-on-surface shadow-2xl w-full max-w-lg",
   inputClassName = "w-full bg-surface-container-highest border-0 rounded-lg py-3 px-4 focus:ring-2 focus:ring-primary focus:bg-white transition-all outline-none"
 }: ContactFormProps) {
   const [isSubmitting, setIsSubmitting] = useState(false);

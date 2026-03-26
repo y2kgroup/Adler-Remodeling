@@ -30,7 +30,7 @@ export default function Doors() {
       </section>
 
       {/* Featured Collections: Entry vs Patio */}
-      <section className="py-24 bg-surface px-8">
+      <section className="py-16 lg:py-24 bg-surface px-8">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
             <div className="max-w-xl">
@@ -83,7 +83,7 @@ export default function Doors() {
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             {/* Security Card */}
-            <div className="group p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left flex flex-col">
+            <div className="group p-6 lg:p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left flex flex-col">
               <div className="w-20 h-20 bg-[#fcb900]/10 rounded-full flex items-center justify-center mb-8 group-hover:bg-[#fcb900]/20 transition-colors">
                 <span className="material-symbols-outlined text-[#fcb900] text-4xl" style={{ fontVariationSettings: "'FILL' 1" }} aria-hidden="true">shield</span>
               </div>
@@ -92,7 +92,7 @@ export default function Doors() {
             </div>
 
             {/* Insulation Card */}
-            <div className="group p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left flex flex-col">
+            <div className="group p-6 lg:p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left flex flex-col">
               <div className="w-20 h-20 bg-[#fcb900]/10 rounded-full flex items-center justify-center mb-8 group-hover:bg-[#fcb900]/20 transition-colors">
                 <span className="material-symbols-outlined text-[#fcb900] text-4xl" style={{ fontVariationSettings: "'FILL' 1" }} aria-hidden="true">thermostat</span>
               </div>
@@ -101,7 +101,7 @@ export default function Doors() {
             </div>
 
             {/* Durability Card */}
-            <div className="group p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left flex flex-col">
+            <div className="group p-6 lg:p-12 bg-surface-container-lowest rounded-xl hover:shadow-2xl transition-all duration-500 border border-outline-variant/10 text-left flex flex-col">
               <div className="w-20 h-20 bg-[#fcb900]/10 rounded-full flex items-center justify-center mb-8 group-hover:bg-[#fcb900]/20 transition-colors">
                 <span className="material-symbols-outlined text-[#fcb900] text-4xl" style={{ fontVariationSettings: "'FILL' 1" }} aria-hidden="true">diamond</span>
               </div>
@@ -113,9 +113,9 @@ export default function Doors() {
       </section>
 
       {/* Estimate Form Section */}
-      <section className="py-24 bg-white px-8" id="estimate">
+      <section className="py-16 lg:py-24 bg-white px-8" id="estimate">
         <div className="max-w-7xl mx-auto bg-on-surface text-white rounded-[2rem] overflow-hidden flex flex-col lg:flex-row shadow-2xl">
-          <div className="lg:w-1/2 p-12 md:p-20 flex flex-col justify-center">
+          <div className="lg:w-1/2 p-6 md:p-6 lg:p-12 lg:p-20 flex flex-col justify-center">
             <h2 className="text-4xl md:text-5xl font-headline font-extrabold mb-6 leading-tight">Ready to transform your entrance?</h2>
             <p className="text-zinc-400 text-lg mb-8">Schedule a free design consultation. Our specialists will help you select the perfect materials, security features, and finishes for your home.</p>
             <div className="space-y-6">
@@ -135,7 +135,7 @@ export default function Doors() {
           </div>
           <ContactForm 
             title="Schedule Your Consultation"
-            className="lg:w-1/2 bg-surface-container-highest/10 p-12 md:p-20 text-on-surface"
+            className="lg:w-1/2 bg-surface-container-highest/10 p-6 md:p-6 lg:p-12 lg:p-20 text-on-surface"
             inputClassName="w-full bg-zinc-900 border-0 rounded-lg p-4 focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-white outline-none"
           />
         </div>

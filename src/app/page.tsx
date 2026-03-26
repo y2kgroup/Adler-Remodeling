@@ -33,7 +33,7 @@ export default function Home() {
       </section>
 
       {/* Services Section: Symmetrical Layout */}
-      <section className="py-24 px-8 max-w-7xl mx-auto">
+      <section className="py-16 lg:py-24 px-8 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Windows Block */}
           <div className="group cursor-pointer">
@@ -76,7 +76,7 @@ export default function Home() {
       </section>
 
       {/* Before & After Showcase */}
-      <section className="py-24 bg-white">
+      <section className="py-16 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-8">
           <div className="text-center mb-16">
             <span className="text-primary font-headline font-bold tracking-widest text-xs uppercase mb-2 block">Visual Proof</span>
@@ -111,7 +111,7 @@ export default function Home() {
       </section>
 
       {/* Our Hassle-Free Process */}
-      <section className="bg-surface-container-low py-24 px-8 overflow-hidden">
+      <section className="bg-surface-container-low py-16 lg:py-24 px-8 overflow-hidden">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
             <div className="max-w-xl">
@@ -193,7 +193,7 @@ export default function Home() {
           {/* Sliding Track */}
           <div className="flex w-max animate-carousel hover:[animation-play-state:paused]">
             {/* First Set */}
-            <div className="flex items-center justify-around w-max gap-16 md:gap-24 px-10">
+            <div className="flex items-center justify-around w-max gap-16 md:gap-24 px-4 md:px-10">
               {[
                 { name: "Milgard Windows & Doors", file: "milgard.png" },
                 { name: "Anlin Window Systems", file: "anlin.png" },
@@ -212,7 +212,7 @@ export default function Home() {
               ))}
             </div>
             {/* Duplicate Set for Infinite Scroll */}
-            <div className="flex items-center justify-around w-max gap-16 md:gap-24 px-10">
+            <div className="flex items-center justify-around w-max gap-16 md:gap-24 px-4 md:px-10">
               {[
                 { name: "Milgard Windows & Doors", file: "milgard.png" },
                 { name: "Anlin Window Systems", file: "anlin.png" },
@@ -235,8 +235,8 @@ export default function Home() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-24 px-8 bg-on-surface text-white">
-        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+      <section id="contact" className="py-16 lg:py-24 px-8 bg-on-surface text-white">
+        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           <div>
             <h2 className="text-5xl md:text-6xl font-headline font-extrabold tracking-tighter mb-6 leading-tight">
               Ready to <span className="text-[#fcb900]">Upgrade?</span><br />Get Your Free Estimate!
@@ -256,7 +256,7 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <ContactForm className="bg-white p-10 rounded-2xl text-on-surface shadow-2xl w-full max-w-lg mx-auto" />
+          <ContactForm className="bg-white p-6 md:p-10 rounded-2xl text-on-surface shadow-2xl w-full max-w-lg mx-auto" />
         </div>
       </section>
     </>

@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function SocialSidebar() {
   return (
-    <div className="fixed left-0 top-1/2 -translate-y-1/2 z-50 flex flex-col gap-3 p-2.5 bg-[#fcb900] shadow-[6px_0_20px_-5px_rgba(252,185,0,0.6)] rounded-r-2xl border border-l-0 border-[#e5a800]">
+    <div className="hidden md:flex fixed left-0 top-1/2 -translate-y-1/2 z-50 flex-col gap-3 p-2.5 bg-[#fcb900] shadow-[6px_0_20px_-5px_rgba(252,185,0,0.6)] rounded-r-2xl border border-l-0 border-[#e5a800]">
       
       {/* Facebook - Circular Standard */}
       <a 
