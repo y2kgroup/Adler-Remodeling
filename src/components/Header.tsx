@@ -72,41 +72,42 @@ export default function Header() {
           </button>
         </div>
 
-        {/* Mobile Dropdown Overlay Dashboard */}
-        <div 
-          className={`fixed inset-0 bg-white dark:bg-zinc-950 z-40 flex flex-col pt-28 px-8 transition-transform duration-300 ease-in-out md:hidden ${
-            isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
-          }`}
-        >
-          <nav className="flex flex-col gap-6 text-2xl mt-4">
-            {navLinks.map((link) => (
-              <Link
-                key={link.name}
-                href={link.href}
-                className={
-                  pathname === link.href
-                    ? "text-primary dark:text-primary-container font-headline font-bold border-l-4 border-primary pl-4"
-                    : "text-zinc-600 dark:text-zinc-400 font-medium font-headline pl-4"
-                }
-              >
-                {link.name}
-              </Link>
-            ))}
-          </nav>
-          
-          <div className="mt-12 flex flex-col gap-6">
-            <div className="text-zinc-500 dark:text-zinc-400 font-bold font-headline text-lg pl-4 border-l-4 border-transparent">
-              <span>Licence # 1051596</span>
-            </div>
-            <button 
-              onClick={() => { setIsModalOpen(true); setIsMobileMenuOpen(false); }}
-              className="w-full bg-primary text-white py-4 rounded-xl font-headline font-bold tracking-widest uppercase shadow-md active:scale-95 transition-all text-center mt-4 text-sm"
-            >
-              Get a Free Estimate
-            </button>
-          </div>
-        </div>
       </header>
+
+      {/* Mobile Dropdown Overlay Dashboard */}
+      <div 
+        className={`fixed inset-0 bg-surface dark:bg-zinc-950 z-30 flex flex-col pt-32 px-8 transition-transform duration-300 ease-in-out md:hidden ${
+          isMobileMenuOpen ? 'translate-x-0' : 'translate-x-full'
+        }`}
+      >
+        <nav className="flex flex-col gap-6 text-2xl mt-4">
+          {navLinks.map((link) => (
+            <Link
+              key={link.name}
+              href={link.href}
+              className={
+                pathname === link.href
+                  ? "text-primary dark:text-primary-container font-headline font-bold border-l-4 border-primary pl-4"
+                  : "text-zinc-600 dark:text-zinc-400 font-medium font-headline pl-4"
+              }
+            >
+              {link.name}
+            </Link>
+          ))}
+        </nav>
+        
+        <div className="mt-12 flex flex-col gap-6">
+          <div className="text-zinc-500 dark:text-zinc-400 font-bold font-headline text-lg pl-4 border-l-4 border-transparent">
+            <span>Licence # 1051596</span>
+          </div>
+          <button 
+            onClick={() => { setIsModalOpen(true); setIsMobileMenuOpen(false); }}
+            className="w-full bg-primary text-white py-4 rounded-xl font-headline font-bold tracking-widest uppercase shadow-md active:scale-95 transition-all text-center mt-4 text-sm"
+          >
+            Get a Free Estimate
+          </button>
+        </div>
+      </div>
 
       {/* Interactive Free Estimate Modal */}
       <EstimateModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
